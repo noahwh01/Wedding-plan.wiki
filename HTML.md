@@ -7,7 +7,7 @@
 <p>	Defines a paragraph
 <br>	Inserts a single line break
 <hr>	Defines a thematic change in the content
-<!--...-->	Defines a comment
+	Defines a comment
 Formatting
 Tag	Description
 <acronym>	Not supported in HTML5. Use <abbr> instead.
