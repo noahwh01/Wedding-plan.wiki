@@ -1,4 +1,4 @@
-<!DOCTYPE> 	Defines the document type
+<!––<!DOCTYPE> 	Defines the document type
 <html>	Defines an HTML document
 <head>	Defines information about the document
 <title>	Defines a title for the document
@@ -151,4 +151,4 @@ Tag	Description
 Defines an embedded applet
 <embed>	Defines a container for an external (non-HTML) application
 <object>	Defines an embedded object
-<param>	Defines a parameter for an object
+<param>	Defines a parameter for an object––>
